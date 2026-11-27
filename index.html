@@ -2,7 +2,7 @@
 <html>
     <head>
   <meta charset="UTF-8">
-  <title>placeholde meno</title>
+  <title>placeholder name</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="style.css">
     </head>
@@ -16,49 +16,55 @@
     <input type="search" name="q" placeholder="Search..." aria-label="Search">
     <button type="submit">Search</button>
   </form>
-</div>
+  <div class="shopping_cart">
+    <a href="cart.html">
+      <img src="cart.png" alt="Shopping Cart" class="shopping_cart_icon">
+    </a>
+  </div>
+ </div>
     <div class="page-layout">
-      <main class="card-grid">
-        <div class="container">
-          <p>hello world</p>
-        </div>
-        <div class="container">
-          <p>hello world</p>
-        </div>
-        <div class="container">
-          <p>hello world</p>
-        </div>
-        <div class="test">
-          <p>toto by malo byt nizsie</p>
-        </div>
-        <div class="test">
-          <p>toto by malo byt nizsie</p>
-        </div>
-        <div class="test">
-          <p>toto by malo byt nizsie</p>
-        </div>
-        <div class="super">
-          <p>ine produkty</p>
-        </div>
-        <div class="super">
-          <p>ine produkty</p>
-        </div>
-        <div class="super">
-          <p>ine produkty</p>
-        </div>
-      </main>
-      <aside class="sidebar">
+   <div class="card-grid">
+     <div class="container">
+       <div class="container-item"><img src="portrait.jpg" width="auto" height="250"></div>
+       <div class="container-item"><img src="portrait.jpg" width="auto" height="250"></div>
+       <div class="container-item"><img src="portrait.jpg" width="auto" height="250"></div>
+       <div class="container-item"><img src="portrait.jpg" width="auto" height="250"></div>
+       <div class="container-item"><img src="portrait.jpg" width="auto" height="250"></div>
+       <div class="container-item"><img src="portrait.jpg" width="auto" height="250"></div>
+        <div class="container-item"><img src="portrait.jpg" width="auto" height="250"></div>
+       <div class="container-item"><img src="portrait.jpg" width="auto" height="250"></div>
+       <div class="container-item"><img src="portrait.jpg" width="auto" height="250"></div>
+     </div>
+   </div>
+      <div class="sidebar">
       <ul class="sidebar-menu">
       <li><a href="index.html">Home</a></li>
       <li><a href="products.html">Products</a></li>
       <li><a href="about.html">About</a></li>
       <li><a href="contact.html">Contact</a></li>
       </ul>
-      </aside>
-    </div>
+      </div>
+ </div>
     <div class="footer">
   <p>toto bude akoze terms of conduct a copyright a rozne dalse velmi uzitocne vecicky</p>
     </div>
+    <div class="portrait-control">
+      <button id="show-portrait" type="button">Button</button>
+      <img id="portrait" src="portrait.jpg" alt="Portrait" hidden>
+    </div>
+    <script>
+      const showPortraitButton = document.getElementById("show-portrait");
+      const portrait = document.getElementById("portrait");
+      let portraitTimer;
+
+      showPortraitButton.addEventListener("click", function () {
+        portrait.hidden = false;
+        clearTimeout(portraitTimer);
+        portraitTimer = setTimeout(function () {
+          portrait.hidden = true;
+        }, 1000);
+      });
+    </script>
 </body>  
 
 
