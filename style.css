@@ -15,10 +15,10 @@ body{
 .container {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    grid-template-rows: repeat(3, minmax(120px, auto));
+    grid-template-rows: repeat(3, minmax(280px, auto));
     gap: 16px;
     width: 100%;
-    height: 800px;
+    height: auto;
     box-sizing: border-box;
 }
 
@@ -29,12 +29,36 @@ body{
 }
 
 .container-item {
-    display: grid;
-    place-items: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
     min-width: 0;
+    padding: 12px;
     box-sizing: border-box;
     background-color: #ffbd59;
     border: 1px solid #cccccc;
+    text-align: center;
+}
+
+.container-item img {
+    max-width: 100%;
+    height: 180px;
+    object-fit: contain;
+}
+
+.container-item h2,
+.product-price {
+    margin: 0;
+}
+
+.container-item h2 {
+    font-size: 1.1rem;
+}
+
+.product-price {
+    font-weight: bold;
 }
 
 .container-item:hover {
