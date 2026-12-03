@@ -2,13 +2,106 @@
 <html>
     <head>
   <meta charset="UTF-8">
-  <title>products</title>
+  <title>placeholder name</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="style.css">
     </head>
 
-  <p> oops, nothing here :P </p>
+<body>
+<div class="header">
+  <a href="index.html">
+    <img src="logo.png" alt="Logo" class="logo">
+  </a>
+  <form class="search-form" role="search" action="index.html" method="get">
+    <input type="search" name="q" placeholder="Search..." aria-label="Search">
+    <button type="submit">Search</button>
+  </form>
+  <div class="shopping_cart">
+    <a href="cart.html">
+      <img src="cart.png" alt="Shopping Cart" class="shopping_cart_icon">
+    </a>
+  </div>
+ </div>
+    <div class="page-layout">
+   <div class="card-grid">
+     <div class="container">
+       <a class="container-item" href="test.html">
+         <img src="backpack.png" alt="Waypoint Trail Backpack">
+         <h2>Waypoint Trail Backpack</h2>
+         <p class="product-price">$24.50</p>
+       </a>
+       <a class="container-item" href="test.html">
+         <img src="cup.png" alt="Cinderstone Espresso Cup">
+         <h2>Cinderstone Espresso Cup</h2>
+         <p class="product-price">$19.99</p>
+       </a>
+       <a class="container-item" href="test.html">
+         <img src="wrist_watch.png" alt="SummitTrack Fitness Watch">
+         <h2>SummitTrack Fitness Watch</h2>
+         <p class="product-price">$24.50</p>
+       </a>
+       <a class="container-item" href="test.html">
+         <img src="headphones.png" alt="PulseWave Wireless Headphones">
+         <h2>PulseWave Wireless Headphones</h2>
+         <p class="product-price">$89.99</p>
+       </a>
+       <a class="container-item" href="test.html">
+         <img src="bottle.png" alt="SolarSip Steel Bottle">
+         <h2>SolarSip Steel Bottle</h2>
+         <p class="product-price">$29.99</p>
+       </a>
+       <a class="container-item" href="test.html">
+         <img src="wallet.png" alt="Northstar Leather Bifold">
+         <h2>Northstar Leather Bifold</h2>
+         <p class="product-price">$27.99</p>
+       </a>
+       <a class="container-item" href="test.html">
+         <img src="hoodie.png" alt="Cloudline Fleece Hoodie">
+         <h2>Cloudline Fleece Hoodie</h2>
+         <p class="product-price"><del>$29.99</del> $24.50</p>
+       </a>
+       <a class="container-item" href="test.html">
+         <img src="keyboard.png" alt="Keyforge Mechanical Keyboard">
+         <h2>Keyforge Mechanical Keyboard</h2>
+        <p class="product-price">$89.99</p>
+       </a>
+       <a class="container-item" href="test.html">
+         <img src="speaker.png" alt="PocketBeat Mini Speaker">
+         <h2>PocketBeat Mini Speaker</h2>
+         <p class="product-price">$15.99</p>
+       </a>
+     </div>
+   </div>
+      <div class="sidebar">
+      <ul class="sidebar-menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Products [WORK IN PROGRESS]</a></li>
+      <li><a href="about.html">About[WORK IN PROGRESS]</a></li>
+      <li><a href="contact.html">Contact[WORK IN PROGRESS]</a></li>
+      </ul>
+      </div>
+ </div>
+    <div class="footer">
+  <p>toto bude akoze terms of conduct a copyright a rozne dalse velmi uzitocne vecicky</p>
+    </div>
+    <div class="portrait-control">
+      <button id="show-portrait" type="button">Button</button>
+      <img id="portrait" src="portrait.jpg" alt="Portrait" hidden>
+    </div>
+    <script>
+      const showPortraitButton = document.getElementById("show-portrait");
+      const portrait = document.getElementById("portrait");
+      let portraitTimer;
+
+      showPortraitButton.addEventListener("click", function () {
+        portrait.hidden = false;
+        clearTimeout(portraitTimer);
+        portraitTimer = setTimeout(function () {
+          portrait.hidden = true;
+        }, 1000);
+      });
+    </script>
+</body>  
 
 
-<a href="index.html">go back to home page</a>
 </html>
