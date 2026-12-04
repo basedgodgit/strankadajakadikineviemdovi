@@ -1,0 +1,22 @@
+.header {
+  height: 100px;
+  padding: 0 20px;
+  box-sizing: border-box;
+  background-color: #000000;
+  margin: 10px 0 30px;
+}
+.logo {
+  float: left;
+  height: 70px;
+  width: auto;
+  margin-top: 15px; 
+}
+.search-form {
+  float: right;
+  margin-top: 38px; 
+}
+.shopping_cart {
+    float: right;
+    top: 20px;
+    right: 20px;
+}
