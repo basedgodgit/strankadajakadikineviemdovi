@@ -4,9 +4,10 @@
   <meta charset="UTF-8">
   <title>placeholder name</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/head.css">
+  <link rel="stylesheet" href="css/nav.css">
     </head>
-
 <body>
 <div class="header">
   <a href="index.html">
@@ -84,24 +85,5 @@
     <div class="footer">
   <p>toto bude akoze terms of conduct a copyright a rozne dalse velmi uzitocne vecicky</p>
     </div>
-    <div class="portrait-control">
-      <button id="show-portrait" type="button">Button</button>
-      <img id="portrait" src="portrait.jpg" alt="Portrait" hidden>
-    </div>
-    <script>
-      const showPortraitButton = document.getElementById("show-portrait");
-      const portrait = document.getElementById("portrait");
-      let portraitTimer;
-
-      showPortraitButton.addEventListener("click", function () {
-        portrait.hidden = false;
-        clearTimeout(portraitTimer);
-        portraitTimer = setTimeout(function () {
-          portrait.hidden = true;
-        }, 1000);
-      });
-    </script>
 </body>  
-
-
 </html>
